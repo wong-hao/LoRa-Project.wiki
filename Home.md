@@ -4,5 +4,11 @@
 ### 2 相关论文问题
 1. [A Cloud Optimized Link Layer for Low Power Wide Area Networks](https://github.com/wong-hao/LoRa-Literature/wiki/A-Cloud-Optimized-Link-Layer-for-Low-Power-Wide-Area-Networks)
 
-### 3 阿里云服务器运行
-在虚拟机上使用clion运行后cmake-build-debug文件夹中的非exe的二进制可执行文件
+### 3 Clion编译
+1. **Directory:** Linux环境下clion运行后cmake-build-debug文件夹中
+
+### 4 Goland交叉编译
+1. **Run kind**: Directory
+2. **Output Directory:** .\bin
+3. **No** 'Run after build'
+4. **Environment:** GOARCH=amd64;GOOS=linux
