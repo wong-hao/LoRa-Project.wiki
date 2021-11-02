@@ -6,9 +6,22 @@
 
 ### 3 Clion编译
 1. **Directory:** Linux环境下clion运行后cmake-build-debug文件夹中
+2. Cygwin安装
+3. Clang+LLVM安装:
+   - Windows:
+     - 安装MSYS2
+     - 运行``pacman -Sy``、``pacman -Su``、``pacman -S --needed base-devel mingw-w64-x86_64-toolchain``、``pacman -S mingw-w64-clang-x86_64-toolchain``
+     - 将msys2的bin目录放入系统环境变量
+   - Linux: 
+     - [普通用户获得sudo权限](https://blog.csdn.net/sinat_36118270/article/details/62899093)
+     - [debian](https://apt.llvm.org/?utm_source=qq&utm_medium=social&utm_oi=915149243398885376)
+     - Clion中settings->Toolchains:
+       - C compiler: /usr/bin/clang
+       - C++ complier: /usr/bin/clang++
 
 ### 4 Goland交叉编译
-1. **Run kind**: Directory
-2. **Output Directory:** .\bin
-3. **No** 'Run after build'
-4. **Environment:** GOARCH=amd64;GOOS=linux
+1. 系统环境变量GOPATH: E:\Go\gopath，注意每次安装新版本后都会自动生成一个用户环境变量GOPATH需要删除
+2. **Run kind**: Directory
+3. **Output Directory:** .\bin
+4. **No** 'Run after build'
+5. **Environment:** GOARCH=amd64;GOOS=linux
