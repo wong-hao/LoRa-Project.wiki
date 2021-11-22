@@ -16,6 +16,7 @@
      - [普通用户获得sudo权限](https://blog.csdn.net/sinat_36118270/article/details/62899093)
      - [debian](https://apt.llvm.org/?utm_source=qq&utm_medium=social&utm_oi=915149243398885376)
      - Clion中settings->Toolchains:
+       - make: apt-get install cmake后自动detect
        - C compiler: /usr/bin/clang
        - C++ complier: /usr/bin/clang++
 
@@ -25,3 +26,15 @@
 3. **Output Directory:** .\bin
 4. **No** 'Run after build'
 5. **Environment:** GOARCH=amd64;GOOS=linux
+
+### 5 WSL2
+1. [安装](https://docs.microsoft.com/zh-cn/windows/wsl/install-manual#downloading-distributions)
+2. [内存占用](https://blog.n0ts.cn/1155.html)
+3. GUI
+   - [WINDOWS11](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#prerequisites)
+   - [xrdp1](https://blog.csdn.net/weixin_30378963/article/details/112238233)
+   - [xrdp2](https://www.codenong.com/cs106953716/)
+   - [xrdp3](https://blog.csdn.net/Wistral/article/details/95603645)
+   - [vnc1](https://blog.csdn.net/alppkk4545/article/details/101575795)
+   - [vnc2](https://blog.csdn.net/alppkk4545/article/details/101575795)
+4. [移动容器位置](https://baijiahao.baidu.com/s?id=1711473201375899625&wfr=spider&for=pc)
