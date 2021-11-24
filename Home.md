@@ -19,6 +19,11 @@
        - make: apt-get install cmake后自动detect
        - C compiler: /usr/bin/clang
        - C++ complier: /usr/bin/clang++
+    - WSL远程开发
+       - https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-product.html
+       - [Cmake1](https://blog.csdn.net/qq_34935373/article/details/90266958)
+       - [Cmake2](https://www.jianshu.com/p/55249a0272ad)
+
 
 ### 4 Goland交叉编译
 1. 系统环境变量GOPATH: E:\Go\gopath，注意每次安装新版本后都会自动生成一个用户环境变量GOPATH需要删除
@@ -30,11 +35,16 @@
 ### 5 WSL2
 1. [安装](https://docs.microsoft.com/zh-cn/windows/wsl/install-manual#downloading-distributions)
 2. [内存占用](https://blog.n0ts.cn/1155.html)
-3. GUI
-   - [WINDOWS11](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#prerequisites)
-   - [xrdp1](https://blog.csdn.net/weixin_30378963/article/details/112238233)
-   - [xrdp2](https://www.codenong.com/cs106953716/)
-   - [xrdp3](https://blog.csdn.net/Wistral/article/details/95603645)
-   - [vnc1](https://blog.csdn.net/alppkk4545/article/details/101575795)
-   - [vnc2](https://blog.csdn.net/alppkk4545/article/details/101575795)
-4. [移动容器位置](https://baijiahao.baidu.com/s?id=1711473201375899625&wfr=spider&for=pc)
+3. [移动容器位置/备份](https://baijiahao.baidu.com/s?id=1711473201375899625&wfr=spider&for=pc)
+4. [root用户1](https://www.cnblogs.com/microestc/p/13042072.html)
+5. [root用户2](https://blog.csdn.net/zhezhebie/article/details/105168386)
+
+### 6 Linux服务器及WSL使用GUI
+- KDE: ``startplasma-x11``而非``startkde``
+1. [WINDOWS11](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#prerequisites)
+2. [xrdp1](https://blog.csdn.net/weixin_30378963/article/details/112238233)
+3. [xrdp2](https://www.codenong.com/cs106953716/)
+4. [xrdp3](https://blog.csdn.net/Wistral/article/details/95603645)
+5. [xrdp4](https://blog.csdn.net/cheems404/article/details/121014083)
+6. [vnc1](https://blog.csdn.net/alppkk4545/article/details/101575795)
+7. [vnc2](https://blog.csdn.net/alppkk4545/article/details/101575795)
