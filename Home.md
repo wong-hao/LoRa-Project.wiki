@@ -38,6 +38,7 @@
 3. [移动容器位置/备份](https://baijiahao.baidu.com/s?id=1711473201375899625&wfr=spider&for=pc)
 4. [root用户1](https://www.cnblogs.com/microestc/p/13042072.html)
 5. [root用户2](https://blog.csdn.net/zhezhebie/article/details/105168386)
+6. [root用户3](https://blog.csdn.net/qq_20881087/article/details/85259403)
 
 ### 6 Linux服务器及WSL使用GUI
 - KDE: ``startplasma-x11``而非``startkde``
