@@ -49,3 +49,4 @@
 5. [xrdp4](https://blog.csdn.net/cheems404/article/details/121014083)
 6. [vnc1](https://blog.csdn.net/alppkk4545/article/details/101575795)
 7. [vnc2](https://blog.csdn.net/alppkk4545/article/details/101575795)
+8. [浏览器打不开](https://www.jianshu.com/p/28d95ffe24ec)
