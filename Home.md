@@ -1,10 +1,12 @@
 ### 1 Clion编译
 1. **Directory:** Linux环境下clion运行后cmake-build-debug文件夹中
-2. Cygwin安装
-3. Clang+LLVM安装:
+2. Cygwin+LLVM安装（含Linux程序）：
+   - cmake版本较低
+   - llvm检测不到
+3. Clang+LLVM安装（不含linux程序）:
    - Windows:
      - 安装MSYS2
-     - 运行``pacman -Sy``、``pacman -Su``、``pacman -S --needed base-devel mingw-w64-x86_64-toolchain``、``pacman -S mingw-w64-clang-x86_64-toolchain``
+     - 运行``pacman -Sy``、``pacman -Su``、``pacman -S --needed base-devel mingw-w64-x86_64-toolchain``、``pacman -S mingw-w64-clang-x86_64-toolchain``、``pacman -S mingw-w64-clang-x86_64-cmake``
      - 将msys2的bin目录放入系统环境变量
    - Linux: 
      - [普通用户获得sudo权限](https://blog.csdn.net/sinat_36118270/article/details/62899093)
@@ -30,9 +32,10 @@
 1. [安装](https://docs.microsoft.com/zh-cn/windows/wsl/install-manual#downloading-distributions)
 2. [内存占用](https://blog.n0ts.cn/1155.html)
 3. [移动容器位置/备份](https://baijiahao.baidu.com/s?id=1711473201375899625&wfr=spider&for=pc)
-4. [root用户1](https://www.cnblogs.com/microestc/p/13042072.html)
-5. [root用户2](https://blog.csdn.net/zhezhebie/article/details/105168386)
-6. [root用户3](https://blog.csdn.net/qq_20881087/article/details/85259403)
+4. [IP地址](https://docs.microsoft.com/zh-cn/windows/wsl/networking)
+5. [root用户1](https://www.cnblogs.com/microestc/p/13042072.html)
+6. [root用户2](https://blog.csdn.net/zhezhebie/article/details/105168386)
+7. [root用户3](https://blog.csdn.net/qq_20881087/article/details/85259403)
 
 ### 4 Linux服务器及WSL使用GUI
 - KDE: ``startplasma-x11``而非``startkde``
