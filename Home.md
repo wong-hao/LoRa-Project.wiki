@@ -27,6 +27,10 @@
 3. **Output Directory:** .\bin
 4. **No** 'Run after build'
 5. **Environment:** GOARCH=amd64;GOOS=linux
+6. WSL远程开发:
+   - [安装1](https://medium.com/@benzbraunstein/how-to-install-and-setup-golang-development-under-wsl-2-4b8ca7720374)
+   - [WSL2环境变量](https://www.jianshu.com/p/d4a5031cec8d)
+   - [编译](https://blog.jetbrains.com/go/2021/05/05/compile-and-run-go-code-using-wsl-2-and-goland/)
 
 ### 3 WSL2
 1. [安装](https://docs.microsoft.com/zh-cn/windows/wsl/install-manual#downloading-distributions)
