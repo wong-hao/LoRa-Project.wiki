@@ -139,6 +139,37 @@
         restart: unless-stopped
     ```
 
+    - frps
+    ```
+    ---
+    version: "3.1"
+    services:
+      frps:
+        image: snowdreamtech/frps
+        container_name: frps
+        volumes:
+          - /etc/frp/frps.ini:/etc/frp/frps.ini
+        restart: always
+        network_mode: "host"
+    ```
+
+    - rabbitmq
+    ```
+    ---
+    version: "4.3.10"
+    services:
+      rabbitmq:
+        image: rabbitmq:management
+        container_name: some-rabbit
+        hostname: my-rabbit
+        ports:
+          - 15672:15672
+          - 1883:1883
+          - 5672:5672 
+          - 15675:15675 
+        # restart: unless-stopped
+    ```
+
 ### 6 Aliyun
 **[阿里云服务器配置](https://help.aliyun.com/document_detail/25475.html?spm=a2c4g.11186623.2.14.81c071afVJYuXn#allowRemoteAccess)**
 1. ```cpp
@@ -157,3 +188,8 @@
   - [Chirpstack](https://www.chirpstack.io/application-server/use/login/) 
   - 域名解析: ``chirpstack	A	默认	47.110.36.225``，但必须工信部备案
 4. [ECS Linux解决SSH会话连接超时问题](https://help.aliyun.com/document_detail/38034.html)
+
+### 7 MQTT broker: rabbitmq
+1. [安装1](https://blog.csdn.net/HoloLens/article/details/80059991)
+2. [安装2](https://www.xiaoheidiannao.com/215891.html): docker创建的时候指定的 admin用户，请确保该用户有访问 vhost “/”的权限
+3. 注意重启之mqtt插件可能需要手动重启：观察Management
