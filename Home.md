@@ -190,6 +190,6 @@
 4. [ECS Linux解决SSH会话连接超时问题](https://help.aliyun.com/document_detail/38034.html)
 
 ### 7 MQTT broker: rabbitmq
-1. [安装1](https://blog.csdn.net/HoloLens/article/details/80059991)
-2. [安装2](https://www.xiaoheidiannao.com/215891.html): docker创建的时候指定的 admin用户，请确保该用户有访问 vhost “/”的权限
+1. [安装1](https://blog.csdn.net/HoloLens/article/details/80059991): 初始用户只有guest，需要手动创建admin
+2. [安装2](https://www.xiaoheidiannao.com/215891.html): docker上一步创建的时候指定的admin用户，请确保该用户有访问 vhost “/”的权限
 3. 注意重启之mqtt插件可能需要手动重启：观察Management
