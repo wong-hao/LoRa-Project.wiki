@@ -72,7 +72,7 @@
       - 启动与其绑定的容器：docker run imageID
   3. 常用软件配置
 3. - Mysql
-    ```
+    ```docker
     # Use root/example as user/password credentials
       version: '3.1'
 
@@ -100,7 +100,7 @@
     ```
   - EMQX
 
-    ```
+    ```docker
       ---
       version: "4.3.10"
       services:
@@ -117,7 +117,7 @@
 
   - qbittorrent
   
-    ```
+    ```docker
     ---
     version: "2.1"
     services:
@@ -140,7 +140,7 @@
     ```
 
     - frps
-    ```
+    ```docker
     ---
     version: "3.1"
     services:
@@ -148,46 +148,17 @@
         image: snowdreamtech/frps
         container_name: frps
         volumes:
-          - /etc/frp/frps.ini:/etc/frp/frps.ini
+          - ./frps.ini:/etc/frp/frps.ini
         restart: always
         network_mode: "host"
     ```
 
-    - rabbitmq
-    ```
-    ---
-    version: "4.3.10"
-    services:
-      rabbitmq:
-        image: rabbitmq:management
-        container_name: some-rabbit
-        hostname: my-rabbit
-        ports:
-          - 15672:15672
-          - 1883:1883
-          - 5672:5672 
-          - 15675:15675 
-        # restart: unless-stopped
-    ```
-
 ### 6 Aliyun
 **[阿里云服务器配置](https://help.aliyun.com/document_detail/25475.html?spm=a2c4g.11186623.2.14.81c071afVJYuXn#allowRemoteAccess)**
-1. ```cpp
-   协议类型          端口范围          授权对象
-   TCP                1/65535       0.0.0.0/0
-   UDP             8080/8080        0.0.0.0/0
-   UDP             8000/8000        0.0.0.0/0
-   UDP             1700/1700        0.0.0.0/0
-   TCP             1883/1883        0.0.0.0/0
-   ```
-2. ```cpp
-   account  password
-   admin    admin
-   ```
-3. Login:
+1. Login:
   - [Chirpstack](https://www.chirpstack.io/application-server/use/login/) 
   - 域名解析: ``chirpstack	A	默认	47.110.36.225``，但必须工信部备案
-4. [ECS Linux解决SSH会话连接超时问题](https://help.aliyun.com/document_detail/38034.html)
+2. [ECS Linux解决SSH会话连接超时问题](https://help.aliyun.com/document_detail/38034.html)
 
 ### 7 MQTT broker: rabbitmq
 1. [安装1](https://blog.csdn.net/HoloLens/article/details/80059991): 初始用户只有guest，需要手动创建admin
