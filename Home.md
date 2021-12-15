@@ -55,6 +55,7 @@
 ### 5 Docker
 1. [换源](http://testingpai.com/article/1607957866086)
 2. - Docker分离模式后台启动 ``docker-compose up -d``
+   - 进入某个容器``docker exec -it  CONTAINER_ID  bash``
    - 停止后重新启动 ``restart: always``
    - 停止部分容器 ``docker ps -a`` + ``docker stop 容器ID``
    - 停止所有容器 ``docker stop $(docker ps -aq)``
