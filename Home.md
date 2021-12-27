@@ -51,3 +51,28 @@
 6. [vnc1](https://blog.csdn.net/alppkk4545/article/details/101575795)
 7. [vnc2](https://blog.csdn.net/alppkk4545/article/details/101575795)
 8. [浏览器打不开](https://www.jianshu.com/p/28d95ffe24ec)
+
+### 5 HV POWER MONITOR
+1. 注意电压值``Vout``大小及其开启关闭``enable``状态
+2. 根据是否独立供电确定``USBPassthrough = auto`` / ``USBPassthrough = on``
+3. 显示的横轴纵轴由``单位`` / ``offset``决定
+4. Power Consumption
+   - https://electronics.stackexchange.com/a/258890
+   - https://electronics.stackexchange.com/a/24730
+   - [Calculator](https://www.inchcalculator.com/ah-to-kwh-calculator/)
+
+### 6 Dataset
+1. X:
+   - SF
+   - TP
+   - interference / interval
+2. Y:
+   - PDRA: same(看起来) / interval(实际上，因为除了全改对，最终会收敛到一个值)
+   - Throughout
+3. Example:
+   - 12 * huge = 45-50
+   - 8 * huge = 30
+   - 6 * huge + 2 * small = 17-26
+   - 6 * huge = 20-25
+   - 2 * huge + 4 * small = 5-10
+   - 4 * huge = 11-20
