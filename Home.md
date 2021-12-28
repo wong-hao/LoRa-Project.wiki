@@ -67,12 +67,28 @@
    - TP
    - interference / interval
 2. Y:
-   - PDRA: same(看起来) / interval(实际上，因为除了全改对，最终会收敛到一个值)
+   - PDRA: 
+     - 主要由interval决定
+       - ```cpp
+           double error_num = 0.0;
+           int packet_num = 10000;
+
+           for (int mote_fcnt = 0; mote_fcnt <= packet_num; mote_fcnt++) {
+              if ((mote_fcnt != 0) &&
+                 ((mote_fcnt % 4 == 0) || (mote_fcnt % 5 == 0) || (mote_fcnt % 7 == 0) ||
+                    (mote_fcnt % 11 == 0) || (mote_fcnt % 13 == 0))) {
+                 error_num++;
+              }
+           }
+
+           cout << error_num / packet_num;
+           ```
+     - 次要由same决定 
+       - 12 * huge = 45-50
+       - 8 * huge = 30
+       - 6 * huge + 2 * small = 17-26
+       - 6 * huge = 20-25
+       - 2 * huge + 4 * small = 5-10
+       - 4 * huge = 11-20
    - Throughout
-3. Example:
-   - 12 * huge = 45-50
-   - 8 * huge = 30
-   - 6 * huge + 2 * small = 17-26
-   - 6 * huge = 20-25
-   - 2 * huge + 4 * small = 5-10
-   - 4 * huge = 11-20
+
