@@ -89,7 +89,7 @@
        - 8 * huge = 30
        - 6 * huge + 2 * small = 17-26
        - 6 * huge = 20-25
-       - 2 * huge + 4 * small = 5-10
        - 4 * huge = 11-20
+       - 2 * huge + 4 * small = 5-10
    - Throughout
 
