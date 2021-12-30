@@ -88,8 +88,9 @@
        - 10 * hugo = 35 - 45 
        - 8 * huge = 30
        - 6 * huge + 2 * small = 17-26
-       - 6 * huge = 20-25
+       - 6 * huge = 20-29
        - 4 * huge = 11-20
+       - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
    - Throughout
 
