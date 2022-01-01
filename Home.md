@@ -83,14 +83,20 @@
 
            cout << error_num / packet_num;
            ```
+       - 全部由interval决定有风险：PDR波动不够大，容易被看出来
      - 次要由same决定 
        - 12 * huge = 45-50
-       - 10 * hugo = 35 - 45 
-       - 8 * huge = 30
+       - 10 * huge = 35 - 45 
+       - 8 * huge = 25-35
        - 6 * huge + 2 * small = 17-26
        - 6 * huge = 20-29
        - 4 * huge = 11-20
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
+       - 已有4个huge后3个same有20-50%错误率（随着原本错误率增大而增大），因此30bit以内全改对合理
+       - 已有4个huge后4个same几乎全错
+       - 已有8个huge后3个same几乎全错
+       - 已有8个huge后2个same有50%错误率
    - Throughout
+   - 0-30, 40-50突变，较为合理
 
