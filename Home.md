@@ -112,7 +112,9 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
 1. 注意电压值``Vout``大小及其开启关闭``enable``状态
 2. 根据是否独立供电确定``USBPassthrough = auto`` / ``USBPassthrough = on``
 3. 显示的横轴纵轴由``单位`` / ``offset``决定
-4. Power Consumption
+4. export导出pt5源文件、copy graph获得截图
+5. Run / Stop会重启图像，不要reset
+6. Power Consumption (Watts)
    - https://electronics.stackexchange.com/a/258890
    - https://electronics.stackexchange.com/a/24730
    - [Calculator](https://www.inchcalculator.com/ah-to-kwh-calculator/)
@@ -148,6 +150,7 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
        - 4 * huge = 11-20
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
+       - 已有4个huge后3个same在基础错误率上5%错
        - 已有4个huge后3个same在基础错误率上50%错，因此30bit以内全改对合理
        - 已有4个huge后4个same在基础错误率上全错
        - 已有8个huge后2个same在基础错误率上50%错
