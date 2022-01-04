@@ -52,7 +52,63 @@
 7. [vnc2](https://blog.csdn.net/alppkk4545/article/details/101575795)
 8. [浏览器打不开](https://www.jianshu.com/p/28d95ffe24ec)
 
-### 5 HV POWER MONITOR
+### 5 ZSH
+1. [安装](https://zhuanlan.zhihu.com/p/166103184)
+2. [配置](https://blog.csdn.net/weixin_30417487/article/details/96954525)
+```
+# Set up the prompt
+  
+autoload -Uz promptinit
+promptinit
+prompt adam1
+
+setopt histignorealldups sharehistory
+
+# Use emacs keybindings even if our EDITOR is set to vi
+bindkey -e
+
+# Keep 1000 lines of history within the shell and save it to ~/.zsh_history:
+HISTSIZE=1000
+SAVEHIST=1000
+HISTFILE=~/.zsh_history
+
+# Use modern completion system
+autoload -Uz compinit
+compinit
+
+zstyle ':completion:*' auto-description 'specify: %d'
+zstyle ':completion:*' completer _expand _complete _correct _approximate
+zstyle ':completion:*' format 'Completing %d'
+zstyle ':completion:*' group-name ''
+zstyle ':completion:*' menu select=2
+eval "$(dircolors -b)"
+zstyle ':completion:*:default' list-colors ${(s.:.)LS_COLORS}
+zstyle ':completion:*' list-colors ''
+zstyle ':completion:*' list-prompt %SAt %p: Hit TAB for more, or the character to insert%s
+zstyle ':completion:*' matcher-list '' 'm:{a-z}={A-Z}' 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=* l:|=*'
+zstyle ':completion:*' menu select=long
+zstyle ':completion:*' select-prompt %SScrolling active: current selection at %p%s
+zstyle ':completion:*' use-compctl false
+zstyle ':completion:*' verbose true
+
+zstyle ':completion:*:*:kill:*:processes' list-colors '=(#b) #([0-9]#)*=0=01;31'
+zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
+```
+
+3. oh-my-zsh
+   - 修改hosts:
+   ```
+   185.199.108.133 raw.githubusercontent.com
+
+   185.199.109.133 raw.githubusercontent.com
+
+   185.199.110.133 raw.githubusercontent.com
+
+   185.199.111.133 raw.githubusercontent.com
+   ```
+   - github官方repo使用wget安装
+
+### 6 HV POWER MONITOR
 1. 注意电压值``Vout``大小及其开启关闭``enable``状态
 2. 根据是否独立供电确定``USBPassthrough = auto`` / ``USBPassthrough = on``
 3. 显示的横轴纵轴由``单位`` / ``offset``决定
@@ -61,7 +117,7 @@
    - https://electronics.stackexchange.com/a/24730
    - [Calculator](https://www.inchcalculator.com/ah-to-kwh-calculator/)
 
-### 6 Dataset
+### 7 Dataset
 1. X:
    - SF
    - TP
@@ -88,17 +144,19 @@
        - 12 * huge = 45-50
        - 10 * huge = 35 - 45 
        - 8 * huge = 25-35
-       - 6 * huge + 2 * small = 17-26
        - 6 * huge = 20-29
        - 4 * huge = 11-20
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
-       - 已有4个huge后3个same在基础错误率上小于50%错，因此30bit以内全改对合理
-       - 已有4个huge后4个same在基础错误率上大于90%错
-       - 已有8个huge后2个same在基础错误率上大于50%错
-       - 已有8个huge后3个same在基础错误率上大于90%错
-       - Latency从15到0.1，基础错误率上浮20%
+       - 已有4个huge后3个same在基础错误率上50%错，因此30bit以内全改对合理
+       - 已有4个huge后4个same在基础错误率上全错
+       - 已有8个huge后2个same在基础错误率上50%错
+       - 已有8个huge后3个same在基础错误率上全错
        - 相同设置也会有5%上下浮动
+     - Hugo / small
+       - Latency 15s: huge
+       - Latency 0.1s: small
+       - 数量相同，small比hugo少错5-10bit
    - Throughout
    - 0-30, 40-50突变，较为合理(基础错误率30%全错多少有点离谱)
 
