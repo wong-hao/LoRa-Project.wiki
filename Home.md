@@ -150,7 +150,7 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
        - 4 * huge = 11-20
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
-       - 已有4个huge后2个same全对
+       - 已有4个huge后2个same在基础错误率上25%错
        - 已有4个huge后3个same在基础错误率上50%错，因此30bit以内全改对合理
        - 已有4个huge后4个same在基础错误率上全错
        - 已有8个huge后2个same在基础错误率上50%错
