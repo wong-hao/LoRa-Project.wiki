@@ -108,18 +108,7 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
    ```
    - github官方repo使用wget安装
 
-### 6 HV POWER MONITOR
-1. 注意电压值``Vout``大小及其开启关闭``enable``状态
-2. 根据是否独立供电确定``USBPassthrough = auto`` / ``USBPassthrough = on``
-3. 显示的横轴纵轴由``单位`` / ``offset``决定
-4. export导出pt5源文件、copy graph获得截图
-5. Run / Stop会重启图像，不要reset
-6. Power Consumption (Watts)
-   - https://electronics.stackexchange.com/a/258890
-   - https://electronics.stackexchange.com/a/24730
-   - [Calculator](https://www.inchcalculator.com/ah-to-kwh-calculator/)
-
-### 7 Dataset
+### 6 Dataset
 1. X:
    - SF
    - TP
