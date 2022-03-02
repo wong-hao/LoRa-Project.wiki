@@ -40,6 +40,7 @@
 5. [root用户1](https://www.cnblogs.com/microestc/p/13042072.html)
 6. [root用户2](https://blog.csdn.net/zhezhebie/article/details/105168386)
 7. [root用户3](https://blog.csdn.net/qq_20881087/article/details/85259403)
+8. docker文件位置:Debian\var\lib\docker-desktop
 
 ### 4 Linux服务器及WSL使用GUI
 - KDE: ``startplasma-x11``而非``startkde``
@@ -139,7 +140,7 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
        - 4 * huge = 11-20
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
-       - 已有4个huge后2个same在基础错误率上25%错
+       - 已有4个huge后2个same在基础错误率上30%错
        - 已有4个huge后3个same在基础错误率上50%错，因此30bit以内全改对合理
        - 已有4个huge后4个same在基础错误率上全错
        - 已有8个huge后2个same在基础错误率上50%错
