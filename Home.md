@@ -56,6 +56,7 @@
 ### 5 ZSH
 1. [安装](https://zhuanlan.zhihu.com/p/166103184)
 2. [配置](https://blog.csdn.net/weixin_30417487/article/details/96954525)
+   安装完后输入zsh，再输入2，生成默认配置文件
 ```
 # Set up the prompt
   
