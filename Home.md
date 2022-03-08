@@ -11,14 +11,16 @@
    - Linux: 
      - [普通用户获得sudo权限](https://blog.csdn.net/sinat_36118270/article/details/62899093)
      - [debian](https://apt.llvm.org/?utm_source=qq&utm_medium=social&utm_oi=915149243398885376)
-     - Clion中settings->Toolchains:
-       - make: apt-get install cmake后自动detect
-       - C compiler: /usr/bin/clang
-       - C++ complier: /usr/bin/clang++
-    - WSL远程开发
-       - https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-product.html
-       - [Cmake1](https://blog.csdn.net/qq_34935373/article/details/90266958)
-       - [Cmake2](https://www.jianshu.com/p/55249a0272ad)
+   - Clion中settings->Toolchains:
+      - make: 源代码安装cmake生成的bin文件夹中
+      - C compiler: /usr/bin/clang
+      - C++ complier: /usr/bin/clang++
+   - WSL远程开发
+      - https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-product.html
+      - [从Source distributions安装Cmake](https://blog.csdn.net/qq_34935373/article/details/90266958)
+      - 卸载旧版本: make uninstall
+      - [安装Cmake的必备条件](https://www.jianshu.com/p/55249a0272ad)
+      - 注意不用在windows系统上安装cmake
 
 
 ### 2 Goland交叉编译
