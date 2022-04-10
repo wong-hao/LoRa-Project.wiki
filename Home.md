@@ -144,11 +144,14 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
        - 已有4个huge不同后2/3个huge相同：在基础错误率上2-40%错
-       - 已有4个huge不同后4个相同：在基础错误率上全错
-       - 已有8个huge不同后2个相同：在基础错误率上4-60%错
-       - 已有8个huge不同后3个相同：在基础错误率上全错
-       - 已有4个small不同后2-4个small相同：在基础错误率上10%错
+       - 已有4个huge不同后4个huge相同：在基础错误率上全错
+       - 已有8个huge不同后2个huge相同：在基础错误率上4-60%错
+       - 已有8个huge不同后3个huge相同：在基础错误率上全错
+       - 已有4个small不同后2个small相同：在基础错误率上1-20%错
+       - 已有4个small不同后3个small相同：在基础错误率上2-40%错
+       - 已有4个small不同后4个small相同：在基础错误率上全错
        - 已有8个small不同后2个small相同：在基础错误率上50%错
+       - 已有8个small不同后3个small相同：在基础错误率上全错
        - 相同设置也会有5%上下浮动
      - Hugo / small
        - Latency 15s: huge
