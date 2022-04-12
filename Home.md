@@ -160,3 +160,24 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
    - Throughout
    - 0-30, 40-50突变，较为合理(基础错误率30%全错多少有点离谱)
 
+### 7 HV POWER MONITOR
+1. 具体说明书中的USB powered device (mouse, keyboard, etc.)部分
+2. 硬件：
+   - 功耗仪的USBA口-终端的USBA口
+   - 功耗仪的USBB口（正面）-电脑的USBA口（右边）
+   - 功耗仪的USBB口（背面）-电脑的USBA口（左边）
+   - 功耗仪的圆孔（背面）-电源
+   - 结论：电脑被插满了，就连鼠标也没地方用了
+3. 软件：
+   - Set Vout：5V
+   - VOLTAGE SOURCE: USB
+   - DISPLAYED CHANNELS: 
+     - Main
+     - USB
+   - USB PASSTHROUGH：On
+   - DISPLAYED MEASUREMENTS：全勾
+4. 运行：
+   - 设置成功了之后插上即可供电
+   - 功耗软件里的RUN只是开始测量而非开始供电
+5. 计算
+   - 使用USB的3个Avg数值列
