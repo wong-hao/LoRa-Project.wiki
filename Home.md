@@ -143,7 +143,8 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
        - 4 * huge = 11-20
        - 3 * huge = 5-10
        - 2 * huge + 4 * small = 5-10
-       - 已有4个huge不同后2/3个huge相同：在基础错误率上2-40%错
+       - 已有4个huge不同后2个huge相同：在基础错误率上2-40%错
+       - 已有4个huge不同后3个huge相同：在基础错误率上5-70%错
        - 已有4个huge不同后4个huge相同：在基础错误率上全错
        - 已有8个huge不同后2个huge相同：在基础错误率上4-60%错
        - 已有8个huge不同后3个huge相同：在基础错误率上全错
@@ -176,8 +177,11 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
      - USB
    - USB PASSTHROUGH：On
    - DISPLAYED MEASUREMENTS：全勾
-4. 运行：
+4. set capture triggers：
+   - Stop: after N s
+5. 运行：
    - 设置成功了之后插上即可供电
    - 功耗软件里的RUN只是开始测量而非开始供电
-5. 计算
-   - 使用USB的3个Avg数值列
+6. 计算
+   - Main Avg Voltage (V)
+   - USB Avg Current (mA)
