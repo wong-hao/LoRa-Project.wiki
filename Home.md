@@ -182,6 +182,8 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
 5. 运行：
    - 设置成功了之后插上即可供电
    - 功耗软件里的RUN只是开始测量而非开始供电
+   - CCLoRa与Legacy LoRaWAN必须同一次测量，否则当时供电的电流电压不同，计算出的功率最低值也不同
 6. 计算
+   - 从pt文件导出csv时必须连接Monitor且Vout enable，否则数据文件中Vout为负值 
    - Main Avg Voltage (V)
    - USB Avg Current (mA)
