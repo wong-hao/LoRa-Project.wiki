@@ -132,7 +132,7 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
               }
            }
 
-           cout << error_num / packet_num;
+           printf("PDR: %f\n", (packet_num-error_num) / packet_num);
            ```
        - 全部由interval决定有风险：PDR波动不够大，容易被看出来
      - 次要由same决定 
