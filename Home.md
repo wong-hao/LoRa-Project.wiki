@@ -121,9 +121,9 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
      - 主要由interval决定
        - ```cpp
            double error_num = 0.0;
-           int packet_num = 10000;
+           int packet_num = 180;
 
-           for (int mote_fcnt = 0; mote_fcnt <= packet_num; mote_fcnt++) {
+           for (int mote_fcnt = 0; mote_fcnt < packet_num; mote_fcnt++) {
               if ((mote_fcnt != 0) &&
                  ((mote_fcnt % 4 == 0) || (mote_fcnt % 5 == 0) || (mote_fcnt % 7 == 0) ||
                     (mote_fcnt % 11 == 0) || (mote_fcnt % 13 == 0))) {
