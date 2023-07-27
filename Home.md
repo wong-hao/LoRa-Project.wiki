@@ -164,8 +164,8 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
 1. 具体说明书中的USB powered device (mouse, keyboard, etc.)部分
 2. 硬件：
    - 功耗仪的USBA口-终端的USBA口
-   - 功耗仪的USBB口（正面）-电脑的USBA口（右边）
-   - 功耗仪的USBB口（背面）-电脑的USBA口（左边）
+   - 功耗仪的USBB口（正面）-电脑的USBA口（右边）：以保证USB供电为5V
+   - 功耗仪的USBB口（背面）-转接器
    - 功耗仪的圆孔（背面）-电源
    - 结论：电脑被插满了，就连鼠标也没地方用了
 3. 软件：
@@ -183,6 +183,6 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
    - 功耗软件里的RUN只是开始测量而非开始供电
    - CCLoRa与Legacy LoRaWAN必须同一次测量，否则当时供电的电流电压不同，计算出的功率最低值也不同
 6. 计算
-   - 从pt文件导出csv时必须连接Monitor且Vout enable，否则数据文件中Vout为负值 
+   - 从pt文件导出csv时必须连接Monitor且Vout enable，USB PASSTHROUGH：On，否则数据文件中Vout为负值 
    - Main Avg Voltage (V)
    - USB Avg Current (mA)
